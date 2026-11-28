@@ -1,10 +1,10 @@
 /*
   CONFIGURAÇÃO
 
-  CAMPANHA SAZONAL (ex: Dia dos Avós):
+  CAMPANHA SAZONAL (ativa agora: Natal 2026):
   - Para ATIVAR a campanha, mude SITE_CONFIG.campanhaAtiva para true.
   - Para DESATIVAR e voltar a loja normal, mude para false.
-  Quando ativa, o site troca a identidade visual (tema dia-dos-avos),
+  Quando ativa, o site troca a identidade visual (tema do bloco campanha),
   os textos e mostra a lista CAMPAIGN_PRODUCTS no lugar do catálogo normal.
   Os textos da campanha ficam no bloco SITE_CONFIG.campanha abaixo.
 
@@ -37,32 +37,34 @@ const WHATSAPP_MESSAGE =
 const CAMPAIGN_GREETING = "Oii! Vi a campanha da Donna Cestas no Google.";
 
 const SITE_CONFIG = {
-  // Mude para true para ativar a campanha de Dia dos Pais.
-  campanhaAtiva: false,
+  // Mude para false para desligar o Natal e voltar a loja normal.
+  campanhaAtiva: true,
 
   campanha: {
-    tema: "dia-dos-pais",
-    imagem: "assets/amordepai.jpeg",
-    tag: "Dia dos Pais · Edição Presença",
-    titulo: "Valorizar quem esteve presente em cada fase da vida",
+    tema: "natal",
+    // Pre-visualizacao no ar sem ligar o flag: ?preview=natal
+    preview: "natal",
+    imagem: "assets/natal-cesta-encanto.jpg",
+    tag: "Natal em Afeto · 2026",
+    titulo: "Presentes que abraçam",
     texto:
-      "Neste Dia dos Pais, escolhemos a Presença. Há pessoas que transformam nossa caminhada apenas por estarem presentes. Homenageie quem sempre esteve ao seu lado.",
+      "Detalhes que se tornam memórias. Cestas de Natal montadas de forma artesanal, com cartão personalizado e entrega agendada na Grande Florianópolis.",
     botao: "Encomendar pelo WhatsApp",
     mensagemWhatsapp:
-      "Olá! Gostaria de encomendar uma cesta de Dia dos Pais da Donna Cestas.",
-    produtosTitulo: "Catálogo Dia dos Pais",
+      "Olá! Gostaria de encomendar uma cesta de Natal da Donna Cestas.",
+    produtosTitulo: "Catálogo de Natal 2026",
     produtosSubtitulo:
-      "Escolha uma cesta especial e encomende pelo WhatsApp.",
-    menuProdutos: "Dia dos Pais",
+      "Escolha a sua cesta e encomende pelo WhatsApp. Quantidades limitadas.",
+    menuProdutos: "Natal",
     destaques: [
-      ["09 de Agosto", "Dia dos Pais"],
-      ["Pedidos até 07/08", "Pagamento antecipado"],
-      ["Entrega 09/08", "6h às 10h · Floripa, São José e Palhoça"]
+      ["Pedidos até 18/12", "Ou enquanto houver estoque"],
+      ["Entrega agendada", "Combinada no ato do pedido"],
+      ["Cartão personalizado", "Com logo da empresa, se precisar"]
     ],
-    promoTag: "Informações Importantes",
-    promoTitulo: "Pedidos Limitados",
+    promoTag: "Informações importantes",
+    promoTitulo: "Quantidades limitadas",
     promoTexto:
-      "Pedidos através do WhatsApp até 07/08 (ou conforme disponibilidade), mediante pagamento integral antecipado. Não será possível realizar alterações nos itens pré-estabelecidos. Entregas em Florianópolis, São José e Palhoça somente domingo (09/08) entre 6h-10h. Trabalhamos com PIX ou link de crédito (com acréscimo de taxa)."
+      "Nossa produção é artesanal, então trabalhamos com quantidades limitadas. Pedidos até 18/12, podendo encerrar antes conforme o estoque. As entregas são agendadas no ato do pedido. Pagamento por PIX ou link de crédito (com acréscimo de taxa). As cestas podem sofrer alterações nas cores das decorações, e itens em falta são substituídos por outros de valor igual ou maior."
   }
 };
 
@@ -195,43 +197,119 @@ const PRODUCTS = [
   }
 ];
 
-// Produtos exibidos quando a campanha de Dia dos Pais está ativa.
+// Produtos exibidos quando a campanha de Natal esta ativa.
+// Catalogo "Natal em Afeto 2026" enviado pela Marina.
 const CAMPAIGN_PRODUCTS = [
   {
-    nome: "Amor de Pai",
+    nome: "Bolsa Mimo",
     categoria: "Cestas",
-    etiqueta: "Dia dos Pais",
-    selo: "1 pessoa",
-    descricao: "Croissant, Mini Baguete, Cruffin recheado com doce de leite, Pães de Queijo recheados, Bolachas decorada Dia dos Pais, Salame, Queijo Minas Meia Cura, Geléia, Manteiga francesa, Torradas finas, Suco 300ml, Café drip coffee, Frutas da estação, Cartão Personalizado. Ideal para 1 pessoa.",
-    preco: "R$ 249,00",
-    imagem: "assets/amordepai.jpeg",
+    etiqueta: "Natal",
+    selo: "Mimo",
+    descricao: "Bolsa transparente natalina com mini espumante 187ml (consulte os rótulos), mini chocottone 80g embalado em tecido natalino, decoração natalina e cartão personalizado.",
+    preco: "R$ 79,00",
+    imagem: "assets/natal-bolsa-mimo.jpg"
   },
   {
-    nome: "Essência de Pai",
+    nome: "Lata Noel",
     categoria: "Cestas",
-    etiqueta: "Dia dos Pais",
-    selo: "2-3 pessoas",
-    descricao: "Croissant, Mini Baguetes, Cruffin recheado com doce de leite, Pães de Queijo recheados, Bolachas decoradas Dia dos Pais, Crostatine, Waffle, Chocolate, Salame, Queijo Minas Meia Cura, Geléia, Manteiga francesa, Torradas finas, Suco 300ml, Cafés drip coffee, Capuccino, Frutas da estação, Cartão Personalizado. Ideal para 2-3 pessoas.",
-    preco: "R$ 379,00",
-    imagem: "assets/essencia.jpeg",
+    etiqueta: "Natal",
+    selo: "Lata",
+    descricao: "Lata natalina com pedaços de chocottone banhados ao chocolate e cartão personalizado.",
+    preco: "R$ 129,00",
+    imagem: "assets/natal-lata-noel.jpg"
   },
   {
-    nome: "Pai e Filhos",
+    nome: "Cesta Gratidão",
     categoria: "Cestas",
-    etiqueta: "Dia dos Pais",
-    selo: "3-4 pessoas",
-    descricao: "Croissants, Mini Baguetes, Cruffin recheado com doce de leite, Pães de Queijo recheados, Bolacha decoradas Dia dos Pais, Waffle, Crostatines, Chocolate, Salame, Queijo Minas Meia Cura, Geléia, Nutella, Manteiga francesa, Torradas finas, Suco 500ml, Cafés drip coffee, Capuccino, Frutas da estação, Cartão Personalizado. Ideal para 3-4 pessoas.",
-    preco: "R$ 489,00",
-    imagem: "assets/essencia.jpeg",
+    etiqueta: "Natal",
+    selo: "Com vinho",
+    descricao: "Caixa cartonada (consulte as cores) com vinho tinto chileno Antiguas Estancias 750ml, pote personalizado com pedaços de chocottone banhados ao chocolate, chocolate importado, esfera personalizada recheada com mini brownies, decoração natalina e cartão personalizado.",
+    preco: "R$ 254,00",
+    imagem: "assets/natal-cesta-gratidao.jpg",
+    aviso: "Também sai com vinho tinto La Linda 750ml. Consulte no atendimento."
   },
   {
-    nome: "Foto polaroid",
+    nome: "Cesta Prosperidade",
+    categoria: "Cestas",
+    etiqueta: "Natal",
+    selo: "Café",
+    descricao: "Caixa cartonada (consulte as cores) com café gourmet 250g, pote de vidro personalizado com pedaços de chocottone banhados ao chocolate, chocolate importado, xícara personalizada, decoração natalina e cartão personalizado.",
+    preco: "R$ 289,00",
+    imagem: "assets/natal-cesta-prosperidade.jpg"
+  },
+  {
+    nome: "Cesta Memórias",
+    categoria: "Cestas",
+    etiqueta: "Natal",
+    selo: "Cesto de couro",
+    descricao: "Cesto em couro com chocottone 80g embalado em tecido natalino, chá Casa Madeira pêssego, xícara personalizada de Natal, potiche de vidro com mini brownies, enfeite natalino e cartão personalizado.",
+    preco: "R$ 294,00",
+    imagem: "assets/natal-cesta-memorias.jpg"
+  },
+  {
+    nome: "Cesta Encanto",
+    categoria: "Cestas",
+    etiqueta: "Natal",
+    selo: "Espumante",
+    descricao: "Cesta em couro com chocottone 400g embalado em tecido natalino, espumante Casa Perini 750ml, Ferrero Rocher, esfera personalizada recheada com mini brownies, torradas temperadas finas, enfeite natalino e cartão personalizado.",
+    preco: "R$ 349,00",
+    imagem: "assets/natal-cesta-encanto.jpg",
+    aviso: "Também sai com espumante Freixenet Carta Nevada 750ml. Consulte no atendimento."
+  },
+  {
+    nome: "Cesta Celebração",
+    categoria: "Cestas",
+    etiqueta: "Natal",
+    selo: "Espumante",
+    descricao: "Cesta em couro com chocottone 80g embalado em tecido natalino, espumante Casa Perini 750ml, chocolate Alpino, pote personalizado com mini brownies, enfeite natalino e cartão personalizado.",
+    preco: "R$ 372,00",
+    imagem: "assets/natal-cesta-celebracao.jpg",
+    aviso: "Também sai com espumante Freixenet Carta Nevada 750ml. Consulte no atendimento."
+  },
+  {
+    nome: "Cesta Afeto",
+    categoria: "Cestas",
+    etiqueta: "Natal",
+    selo: "Whisky",
+    descricao: "Whisky Black Label 750ml, chocolate importado, torradas temperadas finas, geleia Casa Madeira 240g, queijo fino, chocottone 80g em saco personalizado de juta, enfeite natalino e cartão personalizado.",
+    preco: "R$ 494,00",
+    imagem: "assets/natal-cesta-afeto.jpg"
+  },
+  {
+    nome: "Vinho DV Catena",
     categoria: "Adicionais",
     etiqueta: "Adicional",
-    selo: "Foto",
-    descricao: "Foto polaroid para deixar o presente mais pessoal e afetivo.",
-    preco: "R$ 12,00",
-    imagem: "assets/polaroid.png",
+    selo: "Vinho",
+    descricao: "Vinho DV Catena para incrementar a sua cesta de Natal.",
+    preco: "R$ 151,00",
+    imagem: "assets/natal-vinho-dv-catena.jpg"
+  },
+  {
+    nome: "Mini pinheiro natural",
+    categoria: "Adicionais",
+    etiqueta: "Adicional",
+    selo: "Natural",
+    descricao: "Mini pinheiro natural para acompanhar o presente.",
+    preco: "R$ 160,00",
+    imagem: "assets/natal-mini-pinheiro.jpg"
+  },
+  {
+    nome: "Espumante Casa Perini",
+    categoria: "Adicionais",
+    etiqueta: "Adicional",
+    selo: "Espumante",
+    descricao: "Espumante Casa Perini 750ml para brindar o Natal.",
+    preco: "R$ 79,00",
+    imagem: "assets/natal-espumante-casa-perini.jpg"
+  },
+  {
+    nome: "Ferrero Rocher",
+    categoria: "Adicionais",
+    etiqueta: "Adicional",
+    selo: "Chocolate",
+    descricao: "Caixa de Ferrero Rocher para deixar a cesta ainda mais especial.",
+    preco: "R$ 40,00",
+    imagem: "assets/natal-ferrero-rocher.jpg"
   }
 ];
 
@@ -470,12 +548,14 @@ function buildWhatsappMessage(message) {
 }
 
 // A campanha está ativa se o flag estiver ligado OU se a URL tiver
-// ?preview=avos (permite pré-visualizar no site no ar sem afetar os
-// visitantes reais, antes de ligar campanhaAtiva de verdade).
+// ?preview=<nome em SITE_CONFIG.campanha.preview> (permite pré-visualizar
+// no site no ar sem afetar os visitantes reais, antes de ligar
+// campanhaAtiva de verdade).
 function isCampaignActive() {
   if (SITE_CONFIG.campanhaAtiva) return true;
   try {
-    return new URLSearchParams(window.location.search).get("preview") === "avos";
+    const preview = new URLSearchParams(window.location.search).get("preview");
+    return Boolean(preview) && preview === SITE_CONFIG.campanha.preview;
   } catch (error) {
     return false;
   }

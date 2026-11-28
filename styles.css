@@ -3922,6 +3922,446 @@ body[data-theme="dia-dos-pais"] .instagram-section p {
   color: var(--campaign-brown);
 }
 
+
+/* =========================================================
+   TEMA NATAL 2026 ("Natal em Afeto")
+   Mesma estrutura dos outros temas sazonais. O override do
+   .site-header com !important precisa existir aqui, senao o
+   header continua verde da loja.
+   ========================================================= */
+body[data-theme="natal"] {
+  --campaign-primary: #14432c;
+  --campaign-primary-dark: #0b2b1c;
+  --campaign-soft: #e4efe6;
+  --campaign-cream: #fbf6ec;
+  --campaign-gold: #c9a227;
+  --campaign-brown: #3b4a3f;
+  --campaign-red: #9e1b23;
+  --campaign-red-dark: #7a1118;
+}
+
+/* Topo / header */
+body[data-theme="natal"] .sales-bar {
+  background: var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .site-header {
+  background: var(--campaign-primary) !important;
+  background-image: none !important;
+  box-shadow: 0 12px 35px rgba(20, 67, 44, 0.28) !important;
+}
+
+body[data-theme="natal"] .nav a:hover {
+  color: var(--campaign-gold);
+}
+
+/* Esteira de fotos no header */
+body[data-theme="natal"] .header-photo-marquee {
+  background: rgba(11, 43, 28, 0.18) !important;
+  border-top: 1px solid rgba(201, 162, 39, 0.26) !important;
+}
+
+body[data-theme="natal"] .header-photo-marquee::before {
+  background: linear-gradient(90deg, var(--campaign-primary), transparent) !important;
+}
+
+body[data-theme="natal"] .header-photo-marquee::after {
+  background: linear-gradient(270deg, var(--campaign-primary), transparent) !important;
+}
+
+/* Hero */
+body[data-theme="natal"] .campaign-hero {
+  background:
+    radial-gradient(
+      circle at 82% 18%,
+      rgba(228, 239, 230, 0.56),
+      transparent 260px
+    ),
+    radial-gradient(
+      circle at 48% 100%,
+      rgba(20, 67, 44, 0.28),
+      transparent 380px
+    ),
+    linear-gradient(
+      110deg,
+      #0b2b1c 0%,
+      #14432c 38%,
+      #7a1118 68%,
+      #a86a2a 100%
+    );
+}
+
+body[data-theme="natal"] .campaign-hero::before,
+body[data-theme="natal"] .campaign-hero::after {
+  color: rgba(255, 248, 244, 0.16);
+}
+
+body[data-theme="natal"] .campaign-pill,
+body[data-theme="natal"] .campaign-hero .eyebrow {
+  background: rgba(255, 248, 244, 0.9);
+  color: var(--campaign-primary);
+}
+
+body[data-theme="natal"] .campaign-hero h1,
+body[data-theme="natal"] .campaign-hero h2,
+body[data-theme="natal"] .campaign-hero h3 {
+  color: var(--campaign-cream);
+}
+
+body[data-theme="natal"] .hero-copy p {
+  color: rgba(255, 248, 244, 0.9);
+}
+
+/* Botões */
+body[data-theme="natal"] .primary,
+body[data-theme="natal"] .product-button {
+  background: var(--campaign-primary);
+  color: #fff;
+  box-shadow: 0 16px 36px rgba(20, 67, 44, 0.3);
+}
+
+body[data-theme="natal"] .primary:hover,
+body[data-theme="natal"] .product-button:hover {
+  background: var(--campaign-primary-dark);
+  box-shadow: 0 22px 44px rgba(11, 43, 28, 0.36);
+}
+
+body[data-theme="natal"] .secondary {
+  background: var(--campaign-cream);
+  color: var(--campaign-primary);
+  border: 1px solid rgba(201, 162, 39, 0.42);
+}
+
+body[data-theme="natal"] .secondary:hover {
+  background: var(--campaign-soft);
+  color: var(--campaign-primary-dark);
+}
+
+/* Destaques da hero */
+body[data-theme="natal"] .hero-selling-points div {
+  background: rgba(255, 248, 244, 0.18);
+  border: 1px solid rgba(255, 248, 244, 0.28);
+}
+
+body[data-theme="natal"] .hero-selling-points strong {
+  color: var(--campaign-cream);
+}
+
+body[data-theme="natal"] .hero-selling-points span {
+  color: rgba(255, 248, 244, 0.82);
+}
+
+/* Selo de preço */
+body[data-theme="natal"] .price-badge {
+  background: var(--campaign-cream);
+  color: var(--campaign-primary);
+  box-shadow: 0 18px 45px rgba(11, 43, 28, 0.28);
+}
+
+body[data-theme="natal"] .price-badge strong {
+  color: var(--campaign-primary);
+}
+
+/* Seção produtos */
+body[data-theme="natal"] .products-section {
+  background: #fbf6ec;
+}
+
+body[data-theme="natal"] .products-section .section-heading .eyebrow {
+  background: var(--campaign-cream);
+  color: var(--campaign-primary);
+  border: 1px solid rgba(20, 67, 44, 0.14);
+}
+
+body[data-theme="natal"] .products-section h2 {
+  color: var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .products-section p {
+  color: var(--campaign-brown);
+}
+
+body[data-theme="natal"] .category-tabs button:hover,
+body[data-theme="natal"] .category-tabs button.active {
+  background: var(--campaign-primary);
+  color: #fff;
+}
+
+body[data-theme="natal"] .product-tags span:first-child {
+  background: var(--campaign-primary);
+}
+
+body[data-theme="natal"] .product-tags span:last-child {
+  background: var(--campaign-gold);
+}
+
+body[data-theme="natal"] .product-price {
+  color: var(--campaign-primary-dark);
+}
+
+/* Campanha limitada / informações importantes */
+body[data-theme="natal"] .promo-card {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(11, 43, 28, 0.9),
+      rgba(20, 67, 44, 0.76)
+    ),
+    url("assets/cesta-24.jpg") center/cover;
+}
+
+body[data-theme="natal"] .promo-card .eyebrow {
+  background: rgba(255, 248, 244, 0.92);
+  color: var(--campaign-primary);
+}
+
+body[data-theme="natal"] .promo-card h2 {
+  color: var(--campaign-cream);
+}
+
+body[data-theme="natal"] .promo-card p {
+  color: rgba(255, 248, 244, 0.92);
+}
+
+body[data-theme="natal"] .promo-rules {
+  background: rgba(228, 239, 230, 0.9);
+  border: 1px solid rgba(255, 248, 244, 0.3);
+}
+
+body[data-theme="natal"] .promo-rules li {
+  color: var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .promo-card .btn {
+  background: var(--campaign-cream);
+  color: var(--campaign-primary);
+  box-shadow: 0 18px 42px rgba(11, 43, 28, 0.28);
+}
+
+body[data-theme="natal"] .promo-card .btn:hover {
+  background: var(--campaign-soft);
+  color: var(--campaign-primary-dark);
+}
+
+/* Como funciona */
+body[data-theme="natal"] .steps {
+  background: #fbf6ec;
+}
+
+body[data-theme="natal"] .steps .section-heading h2 {
+  color: var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .steps .section-heading .eyebrow {
+  background: rgba(20, 67, 44, 0.1);
+  color: var(--campaign-primary);
+}
+
+body[data-theme="natal"] .step {
+  background: var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .step strong {
+  color: var(--campaign-gold);
+}
+
+/* Área de entrega */
+body[data-theme="natal"] .delivery-area-section {
+  background:
+    radial-gradient(circle at top left, rgba(228, 239, 230, 0.38), transparent 340px),
+    #fbf6ec;
+}
+
+body[data-theme="natal"] .delivery-area-card {
+  background:
+    linear-gradient(110deg, #fbf6ec 0%, #fffdf8 45%, #e4efe6 100%);
+  border-color: rgba(20, 67, 44, 0.14);
+}
+
+body[data-theme="natal"] .delivery-area-content h2 {
+  color: var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .delivery-area-content p {
+  color: var(--campaign-brown);
+}
+
+body[data-theme="natal"] .delivery-cities span {
+  color: var(--campaign-primary);
+  border-color: rgba(20, 67, 44, 0.14);
+}
+
+body[data-theme="natal"] .delivery-note {
+  color: var(--campaign-primary);
+}
+
+body[data-theme="natal"] .delivery-icon {
+  background: var(--campaign-cream);
+  color: var(--campaign-primary);
+}
+
+/* Feedbacks */
+body[data-theme="natal"] .feedbacks-section {
+  background:
+    radial-gradient(circle at top left, rgba(228, 239, 230, 0.36), transparent 340px),
+    #fbf6ec;
+}
+
+body[data-theme="natal"] .google-rating-card {
+  border-color: rgba(201, 162, 39, 0.34);
+}
+
+body[data-theme="natal"] .google-rating-card span,
+body[data-theme="natal"] .feedback-stars {
+  color: var(--campaign-gold);
+}
+
+body[data-theme="natal"] .google-rating-card strong,
+body[data-theme="natal"] .feedback-card h3,
+body[data-theme="natal"] .feedback-card strong {
+  color: var(--campaign-primary);
+}
+
+body[data-theme="natal"] .feedback-avatar {
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.28), transparent 28px),
+    linear-gradient(135deg, var(--campaign-primary), var(--campaign-primary-dark));
+}
+
+/* Instagram */
+body[data-theme="natal"] .instagram-section {
+  background:
+    radial-gradient(circle at top left, rgba(228, 239, 230, 0.34), transparent 340px),
+    #fbf6ec;
+}
+
+body[data-theme="natal"] .instagram-card {
+  border-color: rgba(20, 67, 44, 0.12);
+}
+
+body[data-theme="natal"] .instagram-content h2 {
+  color: var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .instagram-content p {
+  color: var(--campaign-brown);
+}
+
+/* CTA final */
+body[data-theme="natal"] .final-cta {
+  background:
+    radial-gradient(circle at top, rgba(201, 162, 39, 0.18), transparent 360px),
+    var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .final-cta h2 {
+  color: var(--campaign-gold);
+}
+
+body[data-theme="natal"] .final-cta .eyebrow {
+  background: rgba(255, 248, 244, 0.14);
+  color: var(--campaign-gold);
+}
+
+body[data-theme="natal"] .final-cta p {
+  color: rgba(255, 248, 244, 0.78);
+}
+
+/* Rodapé e institucional */
+body[data-theme="natal"] .footer-institutional strong,
+body[data-theme="natal"] .footer-developed a {
+  color: var(--campaign-primary);
+  border-color: var(--campaign-gold);
+}
+
+body[data-theme="natal"] .footer-institutional a:hover,
+body[data-theme="natal"] .footer-developed a:hover {
+  color: var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .institutional-content h1 {
+  color: var(--campaign-primary);
+}
+
+body[data-theme="natal"] .back-home-button {
+  color: var(--campaign-primary);
+}
+
+body[data-theme="natal"] .back-home-button:hover {
+  background: var(--campaign-soft);
+  border-color: rgba(20, 67, 44, 0.26);
+}
+
+/* Botão flutuante */
+body[data-theme="natal"] .social-toggle {
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.22), transparent 28px),
+    linear-gradient(135deg, var(--campaign-primary), var(--campaign-primary-dark));
+}
+
+body[data-theme="natal"] .social-toggle.active {
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.24), transparent 28px),
+    linear-gradient(135deg, var(--campaign-gold), #b8894f);
+}
+
+body[data-theme="natal"] .campaign-toggle {
+  background: rgba(255, 248, 244, 0.14) !important;
+  border-color: rgba(255, 248, 244, 0.32) !important;
+}
+
+body[data-theme="natal"] .campaign-toggle:hover {
+  background: rgba(255, 248, 244, 0.22) !important;
+}
+
+body[data-theme="natal"] .delivery-area-section .eyebrow,
+body[data-theme="natal"] .feedbacks-section .eyebrow,
+body[data-theme="natal"] .instagram-section .eyebrow {
+  background: #fbf6ec;
+  color: var(--campaign-primary);
+  border: 1px solid rgba(20, 67, 44, 0.16);
+}
+
+body[data-theme="natal"] .delivery-area-section h2,
+body[data-theme="natal"] .feedbacks-section h2,
+body[data-theme="natal"] .instagram-section h2 {
+  color: var(--campaign-primary-dark);
+}
+
+body[data-theme="natal"] .delivery-area-section p,
+body[data-theme="natal"] .feedbacks-section p,
+body[data-theme="natal"] .instagram-section p {
+  color: var(--campaign-brown);
+}
+
+/* Toques de vermelho natalino sobre a base verde */
+body[data-theme="natal"] .sales-bar {
+  background: var(--campaign-red-dark);
+}
+
+body[data-theme="natal"] .product-tags span:last-child {
+  background: var(--campaign-red);
+}
+
+body[data-theme="natal"] .campaign-hero::before,
+body[data-theme="natal"] .campaign-hero::after {
+  content: "\2744";
+  color: rgba(255, 255, 255, 0.16);
+}
+
+body[data-theme="natal"] .delivery-icon {
+  background: var(--campaign-red);
+  color: #fff;
+}
+
+body[data-theme="natal"] .feedback-avatar {
+  background: var(--campaign-red);
+}
+
+body[data-theme="natal"] .step strong {
+  color: var(--campaign-gold);
+}
+
 /* =========================================================
    "O QUE VOCÊ QUER DIZER?" — escolha do presente pelo motivo.
    Só aparece no modo loja; em campanha a seção fica oculta.
