@@ -29,7 +29,7 @@
 */
 
 const WHATSAPP_NUMBER = "5548998279941";
-const INSTAGRAM_URL = "https://www.instagram.com/donnacestasfloripa/";
+const INSTAGRAM_URL = "https://www.instagram.com/donnacestaspalhoca/";
 const WHATSAPP_MESSAGE =
   "Olá! Gostaria de ajuda para escolher um presente da Donna Cestas.";
 
@@ -464,6 +464,28 @@ const OCASIOES = [
   data-landing e adicione a entrada correspondente aqui.
 */
 const LANDINGS = {
+  natal: {
+    origem: "Vim pela página de Natal",
+    // Esta página mostra o catálogo de Natal (CAMPAIGN_PRODUCTS)
+    lista: "campanha",
+    produtos: [
+      "Bolsa Mimo",
+      "Lata Noel",
+      "Cesta Gratidão",
+      "Cesta Prosperidade",
+      "Cesta Memórias",
+      "Cesta Encanto",
+      "Cesta Celebração",
+      "Cesta Afeto"
+    ],
+    adicionais: [
+      "Vinho DV Catena",
+      "Espumante Casa Perini",
+      "Mini pinheiro natural",
+      "Ferrero Rocher"
+    ]
+  },
+
   aniversario: {
     origem: "Vim pela página de presente de aniversário",
     produtos: [
@@ -600,12 +622,16 @@ function setupLanding() {
   const landing = getLanding();
   if (!landing) return;
 
+  // "lista: campanha" usa CAMPAIGN_PRODUCTS (ex.: a página de Natal);
+  // o padrão é o catálogo normal.
+  const fonte = landing.lista === "campanha" ? CAMPAIGN_PRODUCTS : PRODUCTS;
+
   const byName = (nomes) =>
     (nomes || [])
       .map((nome) => {
-        const product = PRODUCTS.find((item) => item.nome === nome);
+        const product = fonte.find((item) => item.nome === nome);
         if (!product) {
-          console.warn(`Página "${document.body.dataset.landing}": produto "${nome}" não existe em PRODUCTS.`);
+          console.warn(`Página "${document.body.dataset.landing}": produto "${nome}" não está na lista usada por ela.`);
         }
         return product;
       })
@@ -629,6 +655,11 @@ function setupLanding() {
 // Aplica a identidade da campanha (tema + textos) quando ativa.
 // Quando inativa, garante o tema da loja e não altera os textos do HTML.
 function applyCampaign() {
+  // Páginas de produto declaram tema e textos no próprio HTML: a campanha
+  // da home não mexe nelas (a de Natal segue natalina mesmo depois que a
+  // campanha for desligada).
+  if (getLanding()) return;
+
   if (!isCampaignActive()) {
     document.body.dataset.theme = "loja";
     return;
