@@ -1,0 +1,51 @@
+# Mantem os catalogos do site iguais aos do Google Drive da Marina.
+#
+# Ela edita no Canva e sobe a nova versao no Drive ("Gerenciar versoes",
+# sempre no mesmo arquivo). Este robo confere o Drive, comprime e publica.
+# O push aqui dispara o deploy na Vercel sozinho.
+#
+# A cada 5 minutos e o intervalo minimo que o GitHub aceita. Na pratica ele
+# costuma atrasar alguns minutos e, em horario de pico, pode pular uma
+# rodada — por isso existe o "Run workflow" manual, que sai na hora.
+name: Catálogos
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: catalogos
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet "PyMuPDF==1.28.0"
+
+      - id: sincroniza
+        run: python scripts/atualiza_catalogos.py
+
+      - name: Publicar
+        if: steps.sincroniza.outputs.mudou == 'true'
+        run: |
+          git config user.name "Robô dos catálogos"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogos scripts/catalogos.lock.json
+          git commit -m "Atualiza os catalogos a partir do Drive
+
+          Publicado pelo robo: a Marina subiu uma versao nova no Drive."
+          # Alguem pode ter dado push nesse meio tempo.
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
