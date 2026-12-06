@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- Google Tag Manager -->
+    <script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-N8SQ6XVD');
+    </script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Donna Cestas | Links</title>
+
+    <!--
+      Esta página é a porta de entrada da bio do Instagram e NÃO pode ser
+      indexada: os catálogos em PDF mostram os valores das cestas, e a regra
+      do site é que quem chega pelo Google (tráfego frio) não veja preço.
+      Por isso ela é noindex, não entra no sitemap e nenhuma página do site
+      aponta para ela. O caminho é de mão única: /links leva ao site, o site
+      nunca leva ao /links.
+    -->
+    <meta name="robots" content="noindex, follow" />
+
+    <link
+      rel="shortcut icon"
+      href="assets/logo-donna-cestas.jpg"
+      type="image/x-icon"
+    />
+
+    <meta
+      name="description"
+      content="Catálogos, WhatsApp e avaliações da Donna Cestas. Cestas de café da manhã, tábuas de frios e presentes em Palhoça, São José e Grande Florianópolis."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Donna Cestas | Links" />
+    <meta
+      property="og:description"
+      content="Catálogos, WhatsApp e avaliações da Donna Cestas."
+    />
+    <meta
+      property="og:image"
+      content="https://www.donnacestasfloripa.com.br/assets/natal-cesta-encanto.jpg"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--
+      A página é autossuficiente de propósito. O styles.css do site tem 110 KB
+      e o script.js tem 42 KB: peso demais para uma página de bio, que precisa
+      abrir instantâneo no 4G. O que ela usa cabe aqui.
+    -->
+    <style>
+      :root {
+        --verde: #14432c;
+        --verde-escuro: #0b2b1c;
+        --dourado: #c9a227;
+        --vermelho: #9e1b23;
+        --creme: #fbf6ec;
+        --claro: rgba(255, 255, 255, 0.92);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        padding: 40px 16px 48px;
+        font-family: "Inter", system-ui, -apple-system, sans-serif;
+        color: var(--creme);
+        background:
+          radial-gradient(
+            circle at 50% 0%,
+            rgba(201, 162, 39, 0.22),
+            transparent 55%
+          ),
+          linear-gradient(170deg, var(--verde) 0%, var(--verde-escuro) 70%);
+        background-attachment: fixed;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .wrap {
+        width: 100%;
+        max-width: 480px;
+        margin: 0 auto;
+      }
+
+      /* ---------- topo ---------- */
+
+      .topo {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .logo {
+        width: 104px;
+        height: 104px;
+        border-radius: 50%;
+        object-fit: cover;
+        background: #fff;
+        border: 3px solid rgba(201, 162, 39, 0.55);
+        box-shadow: 0 14px 38px rgba(0, 0, 0, 0.35);
+      }
+
+      .topo h1 {
+        margin-top: 16px;
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 34px;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+      }
+
+      .topo p {
+        margin-top: 8px;
+        font-size: 14px;
+        line-height: 1.55;
+        color: rgba(251, 246, 236, 0.78);
+      }
+
+      .local {
+        display: inline-block;
+        margin-top: 14px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+        color: var(--creme);
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      /* ---------- botões ---------- */
+
+      .links {
+        display: grid;
+        gap: 12px;
+      }
+
+      .link {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 16px 18px;
+        border-radius: 18px;
+        text-decoration: none;
+        color: var(--creme);
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        transition: transform 0.18s ease, background 0.18s ease;
+      }
+
+      .link:hover,
+      .link:focus-visible {
+        transform: translateY(-2px);
+        background: rgba(255, 255, 255, 0.14);
+      }
+
+      .link:focus-visible {
+        outline: 2px solid var(--dourado);
+        outline-offset: 3px;
+      }
+
+      .icone {
+        flex: 0 0 40px;
+        height: 40px;
+        display: grid;
+        place-items: center;
+        border-radius: 12px;
+        font-size: 19px;
+        background: rgba(255, 255, 255, 0.12);
+      }
+
+      .icone svg {
+        width: 21px;
+        height: 21px;
+        fill: currentColor;
+      }
+
+      .texto {
+        min-width: 0;
+      }
+
+      .texto strong {
+        display: block;
+        font-size: 15.5px;
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .texto span {
+        display: block;
+        margin-top: 3px;
+        font-size: 12.5px;
+        line-height: 1.4;
+        color: rgba(251, 246, 236, 0.68);
+      }
+
+      .seta {
+        margin-left: auto;
+        flex: 0 0 auto;
+        opacity: 0.45;
+        font-size: 17px;
+      }
+
+      /* botão principal: WhatsApp */
+      .link.destaque {
+        color: #0b2b1c;
+        background: linear-gradient(135deg, #f3dca0, var(--dourado));
+        border-color: transparent;
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+      }
+
+      .link.destaque .icone {
+        background: rgba(11, 43, 28, 0.14);
+      }
+
+      .link.destaque .texto span {
+        color: rgba(11, 43, 28, 0.72);
+      }
+
+      .link.destaque:hover,
+      .link.destaque:focus-visible {
+        background: linear-gradient(135deg, #f7e4b4, #d6ae2d);
+      }
+
+      /*
+        Faixa sazonal. Quando o Natal acabar, troque o bloco marcado em
+        "catálogo de Natal" lá embaixo e remova a classe .natal.
+      */
+      .link.natal {
+        background: rgba(158, 27, 35, 0.3);
+        border-color: rgba(201, 162, 39, 0.45);
+      }
+
+      .link.natal:hover,
+      .link.natal:focus-visible {
+        background: rgba(158, 27, 35, 0.44);
+      }
+
+      .link.natal .icone {
+        background: rgba(201, 162, 39, 0.26);
+      }
+
+      .divisor {
+        margin: 22px 0 10px;
+        text-align: center;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 1.6px;
+        text-transform: uppercase;
+        color: rgba(251, 246, 236, 0.45);
+      }
+
+      /* ---------- rodapé ---------- */
+
+      .rodape {
+        margin-top: 30px;
+        text-align: center;
+        font-size: 12px;
+        line-height: 1.7;
+        color: rgba(251, 246, 236, 0.6);
+      }
+
+      .rodape a {
+        color: rgba(251, 246, 236, 0.82);
+      }
+
+      @media (max-width: 380px) {
+        .texto strong {
+          font-size: 14.5px;
+        }
+        .link {
+          padding: 14px 15px;
+          gap: 12px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .link {
+          transition: none;
+        }
+        .link:hover {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-N8SQ6XVD"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager -->
+
+    <main class="wrap">
+      <header class="topo">
+        <img
+          class="logo"
+          src="assets/logo-donna-cestas.jpg"
+          alt="Donna Cestas"
+          width="104"
+          height="104"
+        />
+
+        <h1>Donna Cestas</h1>
+
+        <p>
+          Cestas de café da manhã, tábuas de frios<br />
+          e presentes personalizados
+        </p>
+
+        <span class="local">📍 Palhoça · São José · Grande Florianópolis</span>
+      </header>
+
+      <nav class="links">
+        <a
+          class="link destaque"
+          id="whatsapp"
+          href="https://wa.me/5548998279941?text=Ol%C3%A1!%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20ajuda%20para%20escolher%20um%20presente."
+          target="_blank"
+          rel="noopener"
+          data-link="whatsapp"
+        >
+          <span class="icone" aria-hidden="true">
+            <svg viewBox="0 0 16 16">
+              <path
+                d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"
+              />
+            </svg>
+          </span>
+
+          <span class="texto">
+            <strong>Falar no WhatsApp</strong>
+            <span>Atendimento de segunda a sábado, 8h às 18h</span>
+          </span>
+
+          <span class="seta" aria-hidden="true">›</span>
+        </a>
+
+        <p class="divisor">Catálogos com valores</p>
+
+        <!-- catálogo de Natal: bloco sazonal -->
+        <a
+          class="link natal"
+          href="catalogos/catalogo-natal-2026.pdf"
+          target="_blank"
+          rel="noopener"
+          data-link="catalogo-natal"
+        >
+          <span class="icone" aria-hidden="true">🎄</span>
+
+          <span class="texto">
+            <strong>Catálogo de Natal 2026</strong>
+            <span>Cestas e adicionais · encomendas até 18/12</span>
+          </span>
+
+          <span class="seta" aria-hidden="true">›</span>
+        </a>
+
+        <a
+          class="link"
+          href="catalogos/catalogo-donna-cestas.pdf"
+          target="_blank"
+          rel="noopener"
+          data-link="catalogo-geral"
+        >
+          <span class="icone" aria-hidden="true">📖</span>
+
+          <span class="texto">
+            <strong>Catálogo completo</strong>
+            <span>Cafés da manhã, tábuas de frios e boxes de presente</span>
+          </span>
+
+          <span class="seta" aria-hidden="true">›</span>
+        </a>
+
+        <p class="divisor">Conheça a Donna Cestas</p>
+
+        <a
+          class="link"
+          href="/cestas-de-natal?utm_source=instagram&utm_medium=bio&utm_campaign=links"
+          data-link="site-natal"
+        >
+          <span class="icone" aria-hidden="true">🎁</span>
+
+          <span class="texto">
+            <strong>Ver as cestas de Natal no site</strong>
+            <span>Com os itens de cada cesta e pedido direto</span>
+          </span>
+
+          <span class="seta" aria-hidden="true">›</span>
+        </a>
+
+        <a
+          class="link"
+          href="/?utm_source=instagram&utm_medium=bio&utm_campaign=links"
+          data-link="site-home"
+        >
+          <span class="icone" aria-hidden="true">🌿</span>
+
+          <span class="texto">
+            <strong>Site da Donna Cestas</strong>
+            <span>Todas as cestas, por ocasião e área de entrega</span>
+          </span>
+
+          <span class="seta" aria-hidden="true">›</span>
+        </a>
+
+        <a
+          class="link"
+          href="https://www.google.com/maps?cid=17397157207174017180"
+          target="_blank"
+          rel="noopener"
+          data-link="avaliacoes"
+        >
+          <span class="icone" aria-hidden="true">⭐</span>
+
+          <span class="texto">
+            <strong>Avaliações no Google</strong>
+            <span>5,0 · 67 avaliações de quem já presenteou</span>
+          </span>
+
+          <span class="seta" aria-hidden="true">›</span>
+        </a>
+
+        <a
+          class="link"
+          href="https://www.instagram.com/donnacestaspalhoca/"
+          target="_blank"
+          rel="noopener"
+          data-link="instagram"
+        >
+          <span class="icone" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.81 3.81 0 0 1-1.38-.9 3.81 3.81 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07c-1.28.06-2.15.26-2.91.56-.79.31-1.46.72-2.13 1.38A5.89 5.89 0 0 0 .63 4.14c-.3.76-.5 1.63-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13a5.89 5.89 0 0 0 2.13 1.38c.76.3 1.63.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a5.89 5.89 0 0 0 2.13-1.38 5.89 5.89 0 0 0 1.38-2.13c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.15-.56-2.91a5.89 5.89 0 0 0-1.38-2.13A5.89 5.89 0 0 0 19.86.63c-.76-.3-1.63-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"
+              />
+            </svg>
+          </span>
+
+          <span class="texto">
+            <strong>Instagram</strong>
+            <span>@donnacestaspalhoca</span>
+          </span>
+
+          <span class="seta" aria-hidden="true">›</span>
+        </a>
+      </nav>
+
+      <footer class="rodape">
+        Sede em Palhoça · entregas em Palhoça, São José<br />
+        e Grande Florianópolis<br />
+        <a href="https://wa.me/5548998279941" target="_blank" rel="noopener"
+          >(48) 99827-9941</a
+        >
+      </footer>
+    </main>
+
+    <script>
+      // Manda cada clique para o GTM, para a Marina ver o que a bio traz.
+      document.querySelectorAll("[data-link]").forEach((link) => {
+        link.addEventListener("click", () => {
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({
+            event: "clique_links",
+            link_bio: link.dataset.link
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
