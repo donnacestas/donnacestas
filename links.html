@@ -237,8 +237,9 @@
       }
 
       /*
-        Faixa sazonal. Quando o Natal acabar, troque o bloco marcado em
-        "catálogo de Natal" lá embaixo e remova a classe .natal.
+        Faixa sazonal. Os itens com data-ate somem sozinhos no dia seguinte
+        à data (ver o script no fim da página). No próximo Natal, é só
+        atualizar o ano e a data.
       */
       .link.natal {
         background: rgba(158, 27, 35, 0.3);
@@ -365,6 +366,7 @@
           target="_blank"
           rel="noopener"
           data-link="catalogo-natal"
+          data-ate="2026-12-18"
         >
           <span class="icone" aria-hidden="true">🎄</span>
 
@@ -399,6 +401,7 @@
           class="link"
           href="/cestas-de-natal?utm_source=instagram&utm_medium=bio&utm_campaign=links"
           data-link="site-natal"
+          data-ate="2026-12-18"
         >
           <span class="icone" aria-hidden="true">🎁</span>
 
@@ -476,6 +479,14 @@
     </main>
 
     <script>
+      // Itens sazonais saem do ar sozinhos depois da data em data-ate
+      // (ex.: o catálogo de Natal depois do último dia de encomendas),
+      // para a página nunca oferecer uma campanha encerrada.
+      document.querySelectorAll("[data-ate]").forEach((item) => {
+        const fim = new Date(item.dataset.ate + "T23:59:59");
+        if (Date.now() > fim.getTime()) item.remove();
+      });
+
       // Manda cada clique para o GTM, para a Marina ver o que a bio traz.
       document.querySelectorAll("[data-link]").forEach((link) => {
         link.addEventListener("click", () => {
