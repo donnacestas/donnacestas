@@ -1,0 +1,19 @@
+# Este arquivo existe por causa do GitHub Pages, não do site em si.
+#
+# O site de verdade é servido pela Vercel em donnacestasfloripa.com.br, onde
+# o vercel.json marca os catálogos como noindex (eles mostram preço, e a
+# regra é que quem chega pelo Google não veja preço).
+#
+# Só que o repositório também tem GitHub Pages ligado, servindo uma cópia em
+# donnacestas.github.io/donnacestas/ — e lá o vercel.json não vale. A página
+# /links se protege sozinha, porque leva a meta tag noindex dentro do HTML,
+# mas um PDF não tem onde carregar essa marcação. Então os catálogos ficam
+# de fora da cópia do Pages.
+#
+# O certo mesmo é desligar o GitHub Pages (Settings → Pages → Source: None):
+# a cópia não serve para nada e ainda concorre com o site de verdade no
+# Google. Enquanto não for desligado, é este arquivo que segura os preços.
+exclude:
+  - catalogos
+  - scripts
+  - vercel.json
